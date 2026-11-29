@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-155159-g5l4",
+      "title": "Phantasmagoric Soul",
+      "commanders": [
+        "Phantasmagoric Soul"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-11-28T23:51:59.000Z",
+      "dateEnd": "2026-11-29T01:31:52.195Z",
+      "dateLabel": "11/28/2026, 3:51:59 PM - 11/28/2026, 5:31:52 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261128-155159-g5l4",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 15,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 16
+      }
+    },
+    {
       "id": "20261128-063232-0mmd",
       "title": "Empyrean Soul",
       "commanders": [
