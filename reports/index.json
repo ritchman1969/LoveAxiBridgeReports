@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261129-155358-ntyx",
+      "title": "Phantasmagoric Soul",
+      "commanders": [
+        "Phantasmagoric Soul"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-11-29T23:53:58.000Z",
+      "dateEnd": "2026-11-30T01:10:38.512Z",
+      "dateLabel": "11/29/2026, 3:53:58 PM - 11/29/2026, 5:10:38 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261129-155358-ntyx",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 19,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 11
+      }
+    },
+    {
       "id": "20261129-093408-4xff",
       "title": "Jaxsena",
       "commanders": [
