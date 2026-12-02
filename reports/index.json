@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261201-152623-kihg",
+      "title": "Phantasmagoric Soul",
+      "commanders": [
+        "Phantasmagoric Soul"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-01T23:26:23.000Z",
+      "dateEnd": "2026-12-02T01:18:35.607Z",
+      "dateLabel": "12/1/2026, 3:26:23 PM - 12/1/2026, 5:18:35 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261201-152623-kihg",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 20,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 27,
+        "avgEnemySize": 21
+      }
+    },
+    {
       "id": "20261130-154532-sp76",
       "title": "Abbadon Ironaxe, Ïnara Storm",
       "commanders": [
