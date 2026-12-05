@@ -5,9 +5,43 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.28.0"
   },
   "entries": [
+    {
+      "id": "20261204-155941-kr5b",
+      "title": "Phantasmagoric Soul",
+      "commanders": [
+        "Phantasmagoric Soul"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-04T23:59:41.000Z",
+      "dateEnd": "2026-12-05T01:30:56.433Z",
+      "dateLabel": "12/4/2026, 3:59:41 PM - 12/4/2026, 5:30:56 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261204-155941-kr5b",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 14,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 2,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 18
+      }
+    },
     {
       "id": "20261203-152927-0ru2",
       "title": "Empyrean Soul, Phantasmagoric Soul",
