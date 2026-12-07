@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261206-160719-ooqp",
+      "title": "Phantasmagoric Soul",
+      "commanders": [
+        "Phantasmagoric Soul"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-07T00:07:19.000Z",
+      "dateEnd": "2026-12-07T01:50:02.419Z",
+      "dateLabel": "12/6/2026, 4:07:19 PM - 12/6/2026, 5:50:02 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261206-160719-ooqp",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 15,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 20
+      }
+    },
+    {
       "id": "20261205-155715-2ab4",
       "title": "Phantasmagoric Soul, Wrong Way Foo",
       "commanders": [
