@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261210-155425-6pn8",
+      "title": "Prötectör Of Löve",
+      "commanders": [
+        "Prötectör Of Löve"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-10T23:54:25.000Z",
+      "dateEnd": "2026-12-11T01:31:37.406Z",
+      "dateLabel": "12/10/2026, 3:54:25 PM - 12/10/2026, 5:31:37 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261210-155425-6pn8",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 17,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 5,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 14
+      }
+    },
+    {
       "id": "20261209-154629-csam",
       "title": "Empyrean Soul, Siphon Storm",
       "commanders": [
