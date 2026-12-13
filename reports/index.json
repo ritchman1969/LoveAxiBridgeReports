@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261212-160246-vaap",
+      "title": "Prötectör Of Löve",
+      "commanders": [
+        "Prötectör Of Löve"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-13T00:02:46.000Z",
+      "dateEnd": "2026-12-13T01:05:27.985Z",
+      "dateLabel": "12/12/2026, 4:02:46 PM - 12/12/2026, 5:05:27 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261212-160246-vaap",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 16,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 9,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 21
+      }
+    },
+    {
       "id": "20261212-144645-qsze",
       "title": "Unknown Commander",
       "commanders": [],
