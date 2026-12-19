@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261218-155437-z1e5",
+      "title": "Wrong Way Foo",
+      "commanders": [
+        "Wrong Way Foo"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-18T23:54:37.000Z",
+      "dateEnd": "2026-12-19T01:33:38.256Z",
+      "dateLabel": "12/18/2026, 3:54:37 PM - 12/18/2026, 5:33:38 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261218-155437-z1e5",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 9,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 8,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 11
+      }
+    },
+    {
       "id": "20261217-154108-lxsy",
       "title": "Empyrean Soul, Phantasmagoric Soul",
       "commanders": [
