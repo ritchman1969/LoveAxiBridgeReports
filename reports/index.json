@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261220-170208-x9yd",
+      "title": "Phantasmagoric Soul",
+      "commanders": [
+        "Phantasmagoric Soul"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-21T01:02:08.000Z",
+      "dateEnd": "2026-12-21T01:54:52.551Z",
+      "dateLabel": "12/20/2026, 5:02:08 PM - 12/20/2026, 5:54:52 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261220-170208-x9yd",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 6,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 6,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 26
+      }
+    },
+    {
       "id": "20261220-115059-nhdc",
       "title": "Empyrean Soul, Phantasmagoric Soul, Prötectör Of Löve",
       "commanders": [
