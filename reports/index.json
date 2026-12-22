@@ -9,6 +9,46 @@
   },
   "entries": [
     {
+      "id": "20261221-153750-5gn7",
+      "title": "Abbadon Ironaxe, Wrong Way Foo",
+      "commanders": [
+        "Abbadon Ironaxe",
+        "Wrong Way Foo"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-21T23:37:50.000Z",
+      "dateEnd": "2026-12-22T01:07:02.624Z",
+      "dateLabel": "12/21/2026, 3:37:50 PM - 12/21/2026, 5:07:02 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261221-153750-5gn7",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 24,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 9,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 1,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 39
+      }
+    },
+    {
       "id": "20261220-170208-x9yd",
       "title": "Phantasmagoric Soul",
       "commanders": [
