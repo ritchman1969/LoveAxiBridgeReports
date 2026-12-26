@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261226-123006-uwnu",
+      "title": "Empyrean Soul",
+      "commanders": [
+        "Empyrean Soul"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-26T20:30:06.000Z",
+      "dateEnd": "2026-12-26T21:23:01.798Z",
+      "dateLabel": "12/26/2026, 12:30:06 PM - 12/26/2026, 1:23:01 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261226-123006-uwnu",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 3,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 3,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 5,
+        "avgEnemySize": 3
+      }
+    },
+    {
       "id": "20261222-155357-ip99",
       "title": "Phantasmagoric Soul",
       "commanders": [
