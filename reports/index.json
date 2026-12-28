@@ -5,9 +5,43 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.35.0"
+    "version": "3.37.0"
   },
   "entries": [
+    {
+      "id": "20261227-160552-ofrp",
+      "title": "Dawn Of Foo",
+      "commanders": [
+        "Dawn Of Foo"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-28T00:05:52.000Z",
+      "dateEnd": "2026-12-28T01:14:20.919Z",
+      "dateLabel": "12/27/2026, 4:05:52 PM - 12/27/2026, 5:14:20 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261227-160552-ofrp",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 14,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 9,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 33
+      }
+    },
     {
       "id": "20261226-161632-3k1b",
       "title": "Empyrean Soul",
