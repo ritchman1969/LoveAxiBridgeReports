@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261229-154654-98f1",
+      "title": "Prötectör Of Löve",
+      "commanders": [
+        "Prötectör Of Löve"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-29T23:46:54.000Z",
+      "dateEnd": "2026-12-30T01:33:14.368Z",
+      "dateLabel": "12/29/2026, 3:46:54 PM - 12/29/2026, 5:33:14 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261229-154654-98f1",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 15,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 4,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 22
+      }
+    },
+    {
       "id": "20261228-153430-wrwc",
       "title": "Abbadon Ironaxe, Dawn Of Foo, Wrong Way Foo",
       "commanders": [
