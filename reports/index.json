@@ -9,6 +9,46 @@
   },
   "entries": [
     {
+      "id": "20261230-152354-qqi3",
+      "title": "Abbadon Ironaxe, Empyrean Soul",
+      "commanders": [
+        "Abbadon Ironaxe",
+        "Empyrean Soul"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-30T23:23:54.000Z",
+      "dateEnd": "2026-12-31T00:08:44.293Z",
+      "dateLabel": "12/30/2026, 3:23:54 PM - 12/30/2026, 4:08:44 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261230-152354-qqi3",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 26,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 20,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 1,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 18
+      }
+    },
+    {
       "id": "20261229-154654-98f1",
       "title": "Prötectör Of Löve",
       "commanders": [
