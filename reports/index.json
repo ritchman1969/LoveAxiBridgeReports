@@ -9,6 +9,51 @@
   },
   "entries": [
     {
+      "id": "20261231-155840-ykjo",
+      "title": "Empyrean Soul, Singe U Foo",
+      "commanders": [
+        "Empyrean Soul",
+        "Singe U Foo"
+      ],
+      "guild": {
+        "id": "59A8B8ED-AF80-EA11-81A8-83C7278578E0",
+        "name": "Soulmates Always And Forever",
+        "tag": "LOVE"
+      },
+      "dateStart": "2026-12-31T23:58:40.000Z",
+      "dateEnd": "2027-01-01T04:54:25.634Z",
+      "dateLabel": "12/31/2026, 3:58:40 PM - 12/31/2026, 8:54:25 PM",
+      "url": "https://ritchman1969.github.io/LoveAxiBridgeReports/?report=20261231-155840-ykjo",
+      "publishedBy": "ritchman1969",
+      "summary": {
+        "borderlandsPct": 0.8,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 8,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 3,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 2,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 2,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 12
+      }
+    },
+    {
       "id": "20261230-152354-qqi3",
       "title": "Abbadon Ironaxe, Empyrean Soul",
       "commanders": [
